@@ -1,0 +1,19 @@
+<h1>Pagamento via Pix</h1>
+
+<p id="produto"></p>
+
+<p>Chave Pix:</p>
+<strong>77999498228</strong>
+
+<p>Valor: R$ 19,90</p>
+
+<button onclick="confirmar()">Já paguei</button>
+
+<script>
+document.getElementById("produto").innerText =
+"Produto: " + localStorage.getItem("produto");
+
+function confirmar() {
+    window.location.href = "obrigado.html";
+}
+</script>

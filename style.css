@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: #f4f4f4;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: #007bff;
+    color: white;
+}
+
+#menuBtn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+}
+
+nav {
+    display: none;
+    flex-direction: column;
+    background: #0056b3;
+}
+
+nav a {
+    color: white;
+    padding: 10px;
+}
+
+.hero {
+    background: linear-gradient(135deg, #007bff, #00c6ff);
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+.produtos {
+    padding: 15px;
+    display: grid;
+    gap: 15px;
+}
+
+.produto {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.produto button {
+    width: 100%;
+    background: green;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+.avaliacoes, .garantia {
+    text-align: center;
+    padding: 15px;
+}
